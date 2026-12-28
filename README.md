@@ -15,7 +15,7 @@ I live in Tirana, Albania. By day I work remotely for Administrative Claim Servi
       <a href="https://lekz-pied.vercel.app"><img src="./assets/lekz.jpg" width="100%" alt="Lekz home page with a phone showing a family budget"></a>
       <h3><a href="https://lekz-pied.vercel.app">Lekz</a></h3>
       <p>Family budgeting in lek, euro and dollar. Type <code>kafe&nbsp;300</code> and it becomes a transaction, even without internet.</p>
-      <sub>Nuxt · PostgreSQL · Drizzle · offline-first PWA</sub>
+      <sub>Nuxt · PostgreSQL · Drizzle · offline-first PWA · <a href="https://github.com/Smr002/lekz">source code</a></sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://car-services-xi.vercel.app"><img src="./assets/garage-log.svg" width="100%" alt="Illustration of a repair invoice turning into service, insurance and inspection reminders"></a>

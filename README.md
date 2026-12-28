@@ -5,7 +5,7 @@
 
 I live in Tirana, Albania. By day I work remotely for Administrative Claim Services in Boston, on the software behind insurance claims. The rest of the time I build products for people everywhere.
 
-**[Portfolio](https://web-wizz.vercel.app/)** · **[LinkedIn](https://www.linkedin.com/in/kristi-samara-a6a408294)**
+**[Portfolio](https://ksamara.dev/)** · **[LinkedIn](https://www.linkedin.com/in/kristi-samara-a6a408294)**
 
 ## Try something I built
 

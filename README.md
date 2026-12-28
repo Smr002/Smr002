@@ -1,9 +1,9 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-  <img src="./assets/banner-light.svg" width="100%" alt="Kristi Samara, software engineer in Tirana. I turn ideas into apps people use. Typing kafe 300 becomes a coffee expense of 300 lek.">
+  <img src="./assets/banner-light.svg" width="100%" alt="Kristi Samara, software engineer. Six bytes of binary decode to the letters K, R, I, S, T, I.">
 </picture>
 
-By day I work remotely for Administrative Claim Services in Boston, on the software behind insurance claims. The rest of the time I build products for people everywhere.
+I live in Tirana, Albania. By day I work remotely for Administrative Claim Services in Boston, on the software behind insurance claims. The rest of the time I build products for people everywhere.
 
 **[Portfolio](https://web-wizz.vercel.app/)** · **[LinkedIn](https://www.linkedin.com/in/kristi-samara-a6a408294)**
 
